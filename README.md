@@ -4,6 +4,10 @@ MSc Economics student at **Sharif University of Technology**, working in **appli
 
 **Research interests:** urban and spatial economics · public economics · development economics · economic history · causal inference · machine learning for economics
 
+### CV
+
+[**Download my CV (PDF)**](https://github.com/Shayanpourmasoomi/Shayanpourmasoomi/raw/main/cv/Shayan_Pourmasoomi_CV.pdf) · [View online](https://github.com/Shayanpourmasoomi/Shayanpourmasoomi/blob/main/cv/Shayan_Pourmasoomi_CV.pdf) · *December 2026*
+
 ### Current research
 
 **Do Metro Expansions Change Local Economic Activity? Satellite and Tax Evidence from Tehran** (with Saeed Tajrishy)  
