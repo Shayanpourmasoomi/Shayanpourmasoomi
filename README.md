@@ -2,7 +2,6 @@
 
 MSc Economics student at **Sharif University of Technology**, working in **applied microeconomics and urban economics**. I study how transport infrastructure and public policy shape local economic activity, using causal-inference methods, spatial data and large administrative datasets.
 
-**Research interests:** urban and spatial economics · public economics · development economics · economic history · causal inference · machine learning for economics
 
 ### CV
 
