@@ -10,7 +10,7 @@ MSc Economics student at **Sharif University of Technology**, working in **appli
 ### Current research
 
 **Do Metro Expansions Change Local Economic Activity? Satellite and Tax Evidence from Tehran** (with Saeed Tajrishy)  
-*Working paper, November 2026. Accepted for the Economic Research Forum (ERF) 33rd Annual Conference, April 2027.*
+*Working paper, December 2026. Accepted for the Economic Research Forum (ERF) 33rd Annual Conference, April 2027.*
 
 [**Paper (PDF)**](https://github.com/Shayanpourmasoomi/tehran-metro-local-business/blob/main/paper/Pourmasoomi_Tajrishy_2026_Metro_Expansions_Tehran.pdf) · [**Code and replication files**](https://github.com/Shayanpourmasoomi/tehran-metro-local-business)
 
